@@ -1,0 +1,12 @@
+-- Note: This script won't work until a user is authenticated
+-- It's provided as a reference for seeding data after authentication is set up
+-- You can manually run this after creating an admin account
+
+-- Sample seed data (uncomment and modify user_id after you have a valid authenticated user)
+-- INSERT INTO public.employees (user_id, first_name, last_name, email, phone, department, position, hire_date, salary, status)
+-- VALUES 
+--   ('YOUR_USER_ID_HERE', 'John', 'Doe', 'john.doe@company.com', '+1234567890', 'Engineering', 'Software Engineer', '2023-01-15', 75000.00, 'active'),
+--   ('YOUR_USER_ID_HERE', 'Jane', 'Smith', 'jane.smith@company.com', '+1234567891', 'Marketing', 'Marketing Manager', '2023-02-20', 80000.00, 'active'),
+--   ('YOUR_USER_ID_HERE', 'Bob', 'Johnson', 'bob.johnson@company.com', '+1234567892', 'Sales', 'Sales Representative', '2023-03-10', 65000.00, 'active'),
+--   ('YOUR_USER_ID_HERE', 'Alice', 'Williams', 'alice.williams@company.com', '+1234567893', 'HR', 'HR Specialist', '2023-04-05', 70000.00, 'active'),
+--   ('YOUR_USER_ID_HERE', 'Charlie', 'Brown', 'charlie.brown@company.com', '+1234567894', 'Engineering', 'Senior Developer', '2022-12-01', 95000.00, 'active');
